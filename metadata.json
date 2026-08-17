@@ -1,0 +1,6 @@
+{
+  "name": "Aura & Stone Estate Management",
+  "description": "Premium real estate and estate management portal featuring high-resolution galleries, interactive maps, advanced multi-criteria filters, property valuation, mortgage estimator, and direct broker contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
